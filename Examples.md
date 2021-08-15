@@ -3,7 +3,7 @@
 * [Increment/Decrement Counter example](#Increment/Decrement-Counter)
 * [Passing props example](#Passing-props)
 
-### Increment/Decrement Counter {#tag}
+### Increment/Decrement Counter
 
 ```tsx
 // CounterComponent.tsx
